@@ -1,0 +1,14 @@
+# Maven
+target/
+
+# Local Maven cache override
+.mvn/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
